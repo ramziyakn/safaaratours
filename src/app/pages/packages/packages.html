@@ -1,0 +1,77 @@
+<section class="packages-hero">
+  <div class="container">
+    <h1>Explore Our Holiday Packages</h1>
+
+    <p>
+      Handpicked destinations, unforgettable experiences, and seamless travel planning — all in one
+      place.
+    </p>
+  </div>
+</section>
+<section class="packages-section">
+  <div class="container">
+    <div class="packages-grid">
+      @for (package of packages; track package.id) {
+        <div class="package-card">
+          <div class="image">
+            <img [src]="package.image" [alt]="package.title" />
+
+            <span class="rating"> ⭐ {{ package.rating }} </span>
+          </div>
+
+          <div class="content">
+            <h3>
+              {{ package.title }}
+            </h3>
+
+            <p class="location">
+              {{ package.location }}
+            </p>
+
+            <div class="details">
+              <span>
+                <span class="material-symbols-outlined"> schedule </span>
+
+                {{ package.duration }}
+              </span>
+
+              <span>
+                <span class="material-symbols-outlined"> group </span>
+
+                {{ package.people }}
+              </span>
+            </div>
+
+            <div class="price">
+              <span class="current"> ₹{{ package.price }} </span>
+
+              <span class="old"> ₹{{ package.originalPrice }} </span>
+            </div>
+            <div class="expand-button" (click)="toggleCard(package.id)">
+              <span>
+                {{ expandedId === package.id ? 'Hide Details' : 'More Details' }}
+              </span>
+
+              <span class="material-symbols-outlined">
+                {{ expandedId === package.id ? 'expand_less' : 'expand_more' }}
+              </span>
+            </div>
+            @if (expandedId === package.id) {
+              <div class="boarding-pass">
+                <h4>Your Journey Includes</h4>
+
+                <div class="includes-grid">
+                  @for (item of package.inclusions; track item) {
+                    <div class="include-item">✓ {{ item }}</div>
+                  }
+                </div>
+
+                <button class="book-btn">Book This Package</button>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

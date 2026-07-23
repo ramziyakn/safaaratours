@@ -1,0 +1,29 @@
+<div class="destination-card">
+  <img [src]="destination.image" [alt]="destination.name" />
+
+  <div class="overlay">
+    <div class="top">
+      <span class="rating"> ★ {{ destination.rating }} </span>
+    </div>
+
+    <div class="bottom">
+      <small>
+        {{ destination.country }}
+      </small>
+
+      <h3>
+        {{ destination.name }}
+      </h3>
+
+      <div class="footer">
+        <div>
+          <span class="label"> Starting From </span>
+
+          <h4>₹{{ destination.price | number }}</h4>
+        </div>
+
+        <button routerLink="/destinations">View Details →</button>
+      </div>
+    </div>
+  </div>
+</div>

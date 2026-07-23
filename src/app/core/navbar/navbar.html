@@ -1,0 +1,94 @@
+<nav class="navbar">
+  <div class="container nav-container">
+    <a routerLink="/" class="logo">
+      <span class="logo-main">Safaara</span>
+      <span class="logo-sub">Travels</span>
+    </a>
+
+    <ul class="nav-links">
+      <li>
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+          >Home</a
+        >
+      </li>
+
+      <li><a routerLink="/services" routerLinkActive="active">Services</a></li>
+
+      <li><a routerLink="/destinations" routerLinkActive="active">Destinationss</a></li>
+
+      <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+
+      <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
+    </ul>
+
+    <button class="book-btn">
+      <a href="https://wa.me/918891084390" target="_blank"> Connect Now </a>
+    </button>
+  </div>
+</nav>
+<nav class="navbar">
+  <div class="container nav-container">
+    <!-- Logo -->
+    <a routerLink="/" class="logo" (click)="closeMenu()">
+      <span class="logo-main">Safaara</span>
+      <span class="logo-sub">Travels</span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-links">
+      <li>
+        <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="active">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/services" routerLinkActive="active"> Services </a>
+      </li>
+
+      <li>
+        <a routerLink="/destinations" routerLinkActive="active"> Destinations </a>
+      </li>
+
+      <li>
+        <a routerLink="/about" routerLinkActive="active"> About </a>
+      </li>
+
+      <li>
+        <a routerLink="/contact" routerLinkActive="active"> Contact </a>
+      </li>
+    </ul>
+
+    <button class="book-btn">
+      <a href="https://wa.me/918891084390" target="_blank"> Connect Now </a>
+    </button>
+    <!-- Hamburger -->
+    <button class="hamburger" (click)="toggleMenu()">
+      @if (!isMenuOpen()) {
+        ☰
+      } @else {
+        ✕
+      }
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+
+  @if (isMenuOpen()) {
+    <div class="mobile-menu">
+      <a routerLink="/" (click)="closeMenu()">Home</a>
+
+      <a routerLink="/services" (click)="closeMenu()">services</a>
+
+      <a routerLink="/destinations" (click)="closeMenu()">Destinations</a>
+
+      <a routerLink="/about" (click)="closeMenu()">About</a>
+
+      <a routerLink="/contact" (click)="closeMenu()">Contact</a>
+
+      <button class="book-btn">
+        <a href="https://wa.me/918891084390" target="_blank"> Connect Now </a>
+      </button>
+    </div>
+  }
+</nav>

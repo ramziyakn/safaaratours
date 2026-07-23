@@ -1,0 +1,50 @@
+<section class="service-hero">
+  <div class="container">
+    <h1>Our Services</h1>
+
+    <p>
+      We provide complete travel solutions for holidays, business trips, visa processing, flights
+      and more.
+    </p>
+  </div>
+</section>
+
+<section class="service-list">
+  <div class="container">
+    <mat-accordion multi>
+      <div class="services-grid">
+        @for (service of services; track service.id) {
+          <mat-expansion-panel>
+            <mat-expansion-panel-header>
+              <mat-panel-title>
+                <span class="material-symbols-outlined icon">
+                  {{ service.icon }}
+                </span>
+
+                {{ service.title }}
+              </mat-panel-title>
+            </mat-expansion-panel-header>
+
+            <ul>
+              @for (item of service.items; track item) {
+                <li>✓ {{ item }}</li>
+              }
+            </ul>
+          </mat-expansion-panel>
+        }
+      </div>
+    </mat-accordion>
+  </div>
+</section>
+
+<section class="service-cta">
+  <div class="container">
+    <h2>Ready to Plan Your Next Journey?</h2>
+
+    <p>
+      Contact safaara Travels today and let us help you create unforgettable travel experiences.
+    </p>
+
+    <button mat-flat-button color="primary" routerLink="/contact">Contact Us</button>
+  </div>
+</section>

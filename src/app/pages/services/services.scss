@@ -1,0 +1,171 @@
+.service-hero {
+  position: relative;
+  padding: 130px 20px;
+  text-align: center;
+  color: white;
+
+  background:
+    linear-gradient(rgb(53 27 110 / 31%), rgba(53, 27, 110, 0.82)),
+    url('/images/services/banner.png');
+
+  background-size: cover;
+  background-position: center;
+}
+
+.service-hero::after {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(135deg, rgba(108, 62, 244, 0.35), transparent);
+}
+
+.service-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.service-hero h1 {
+  font-size: 58px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.service-hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 19px;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+.service-list {
+  padding: 90px 0;
+  background: #f8f9fc;
+}
+mat-expansion-panel {
+  margin-bottom: 20px;
+
+  border-radius: 18px !important;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+
+  transition: 0.3s;
+}
+
+mat-expansion-panel:hover {
+  transform: translateY(-3px);
+}
+.mat-expansion-panel-header {
+  padding: 25px 30px !important;
+}
+mat-panel-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  font-size: 18px;
+
+  font-weight: 600;
+}
+.icon {
+  color: #6c3ef4;
+
+  font-size: 30px;
+}
+mat-panel-description {
+  color: #777;
+}
+mat-expansion-panel ul {
+  list-style: none;
+
+  padding: 10px 0 20px;
+}
+
+mat-expansion-panel li {
+  padding: 12px 0;
+
+  border-bottom: 1px solid #eee;
+
+  color: #555;
+
+  transition: 0.3s;
+}
+
+mat-expansion-panel li:hover {
+  color: #6c3ef4;
+
+  padding-left: 10px;
+}
+.service-cta {
+  padding: 100px 20px;
+
+  text-align: center;
+
+  background: linear-gradient(135deg, #6c3ef4, #8e6bff);
+
+  color: white;
+}
+.service-cta {
+  padding: 100px 20px;
+
+  text-align: center;
+
+  background: linear-gradient(135deg, #6c3ef4, #8e6bff);
+
+  color: white;
+}
+.service-cta h2 {
+  font-size: 42px;
+
+  margin-bottom: 20px;
+}
+
+.service-cta p {
+  max-width: 650px;
+
+  margin: auto auto 40px;
+
+  line-height: 1.8;
+}
+.service-cta button {
+  padding: 16px 40px;
+
+  border-radius: 40px;
+  font-size: 16px;
+
+  font-weight: 600;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+
+  align-items: start;
+}
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .service-hero {
+    padding: 90px 20px;
+  }
+
+  .service-hero h1 {
+    font-size: 38px;
+  }
+
+  .service-hero p {
+    font-size: 16px;
+  }
+
+  .service-cta h2 {
+    font-size: 30px;
+  }
+}

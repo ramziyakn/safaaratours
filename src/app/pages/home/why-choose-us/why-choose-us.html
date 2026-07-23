@@ -1,0 +1,32 @@
+<section class="why-choose">
+  <div class="container">
+    <div class="section-header">
+      <span class="subtitle"> WHY CHOOSE US </span>
+
+      <h2>Your Trusted Travel Partner</h2>
+
+      <p>
+        At safaara Travels, we combine exceptional service, carefully curated experiences, and
+        affordable prices to make every journey memorable.
+      </p>
+    </div>
+
+    <div class="feature-grid">
+      @for (feature of features; track feature.title) {
+        <div class="feature-card">
+          <div class="icon">
+            {{ feature.icon }}
+          </div>
+
+          <h3>
+            {{ feature.title }}
+          </h3>
+
+          <p>
+            {{ feature.description }}
+          </p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

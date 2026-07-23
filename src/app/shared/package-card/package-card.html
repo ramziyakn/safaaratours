@@ -1,0 +1,43 @@
+<div class="package-card">
+  <div class="image-wrapper">
+    <img [src]="package.image" [alt]="package.title" />
+
+    <span class="offer"> 🔥 Limited Offer </span>
+  </div>
+
+  <div class="content">
+    <div class="top">
+      <div>
+        <h3>
+          {{ package.title }}
+        </h3>
+
+        <p>📍 {{ package.location }}</p>
+      </div>
+
+      <span class="rating"> ★ {{ package.rating }} </span>
+    </div>
+
+    <div class="details">
+      <span>🕒 {{ package.duration }}</span>
+
+      <span>👥 {{ package.people }}</span>
+
+      <span>✈ Flights Included</span>
+    </div>
+
+    <div class="bottom">
+      <div class="price">
+        <small>
+          <del> ₹{{ package.originalPrice | number }} </del>
+        </small>
+
+        <h4>₹{{ package.price | number }}</h4>
+      </div>
+
+      <button class="mobile-book">
+        <a href="https://wa.me/918891084390" target="_blank"> Connect Now </a>
+      </button>
+    </div>
+  </div>
+</div>

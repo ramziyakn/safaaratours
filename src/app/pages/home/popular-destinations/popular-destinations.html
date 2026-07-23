@@ -1,0 +1,15 @@
+<section class="destinations">
+  <div class="container">
+    <div class="section-header">
+      <h2>Popular Destinations</h2>
+
+      <p>Discover our most loved travel destinations.</p>
+    </div>
+
+    <div class="destination-grid">
+      @for (destination of destinations; track destination.id) {
+        <app-destination-card [destination]="destination"> </app-destination-card>
+      }
+    </div>
+  </div>
+</section>
