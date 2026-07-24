@@ -14,7 +14,7 @@ export class Contact {
   message = '';
 
   sendWhatsApp() {
-    const text = `Hello Safaara Travels,
+    const text = `Hello Safaara Tours,
 
 *New Travel Enquiry*
 
