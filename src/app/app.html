@@ -3,3 +3,43 @@
 <router-outlet></router-outlet>
 
 <app-footer></app-footer>
+
+<!-- WhatsApp Chat Widget -->
+<div class="whatsapp-widget">
+  @if (showWhatsappChat) {
+    <div class="whatsapp-chat">
+      <div class="whatsapp-header">
+        <div class="whatsapp-avatar">✈️</div>
+
+        <div class="whatsapp-title">
+          <strong>Safara Tours</strong>
+          <span>Typically replies instantly</span>
+        </div>
+
+        <button class="close-btn" (click)="closeWhatsappChat()">×</button>
+      </div>
+
+      <div class="whatsapp-body">
+        <div class="welcome-message">
+          👋 Hello!<br />
+          How can we help you plan your trip?
+        </div>
+
+        <textarea [(ngModel)]="whatsappMessage" placeholder="Type your message..." rows="3">
+        </textarea>
+
+        <button class="send-whatsapp" (click)="sendWhatsApp()">➤ Send on WhatsApp</button>
+      </div>
+    </div>
+  }
+
+  <button
+    class="whatsapp-button"
+    (click)="toggleWhatsappChat()"
+    aria-label="Chat with Safara Tours"
+  >
+    @if (!showWhatsappChat) {
+      <i class="fab fa-whatsapp"></i>
+    }
+  </button>
+</div>
