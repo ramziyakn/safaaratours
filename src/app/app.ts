@@ -25,7 +25,7 @@ export class App {
   }
 
   sendWhatsApp(): void {
-    const phoneNumber = '919567149288';
+    const phoneNumber = '917902835185';
 
     const message =
       this.whatsappMessage.trim() ||

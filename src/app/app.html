@@ -32,14 +32,13 @@
       </div>
     </div>
   }
-
-  <button
-    class="whatsapp-button"
-    (click)="toggleWhatsappChat()"
-    aria-label="Chat with Safara Tours"
-  >
-    @if (!showWhatsappChat) {
+  @if (!showWhatsappChat) {
+    <button
+      class="whatsapp-button"
+      (click)="toggleWhatsappChat()"
+      aria-label="Chat with Safara Tours"
+    >
       <i class="fab fa-whatsapp"></i>
-    }
-  </button>
+    </button>
+  }
 </div>
