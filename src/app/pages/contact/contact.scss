@@ -33,29 +33,7 @@
 
   gap: 60px;
 }
-.info-card {
-  background: #fff;
 
-  padding: 24px;
-
-  margin-top: 20px;
-
-  border-radius: 18px;
-
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-}
-.info-card h4 {
-  color: #6c3ef4;
-
-  margin-bottom: 15px;
-}
-.info-card a {
-  color: #333;
-
-  text-decoration: none;
-
-  line-height: 2;
-}
 .contact-form {
   background: #fff;
 
@@ -116,54 +94,322 @@
 
   color: white;
 }
-.whatsapp-btn {
-  display: inline-block;
 
-  margin-top: 25px;
+/* ================================
+   CONTACT SECTION
+================================ */
 
-  background: #25d366;
-
-  color: white;
-
-  padding: 16px 38px;
-
-  border-radius: 40px;
-
-  text-decoration: none;
-
-  font-weight: 600;
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 30px;
 }
-.whatsapp-link {
-  display: inline-flex;
 
-  align-items: center;
+/* ================================
+   LEFT - CONTACT INFO
+================================ */
 
-  justify-content: center;
+.contact-info {
+  padding-right: 20px;
+}
 
-  margin-top: 15px;
+.section-tag {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #7c3aed;
+}
 
-  padding: 14px 28px;
+.contact-info h2 {
+  font-size: 42px;
+  line-height: 1.15;
+  margin: 0 0 18px;
+  color: #222;
+  font-weight: 700;
+}
 
-  background: #25d366;
+.contact-info > p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  max-width: 560px;
+  margin-bottom: 35px;
+}
 
-  color: #fff !important;
+/* ================================
+   CONTACT DETAILS
+================================ */
 
-  border-radius: 40px;
+.info-card {
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
 
+.info-card:first-of-type {
+  border-top: 1px solid #eee;
+}
+
+.info-card h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #222;
+  font-weight: 700;
+}
+
+.info-card p {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.info-card a {
+  color: #555;
   text-decoration: none;
+  font-size: 14px;
+  line-height: 2;
+  transition: 0.2s ease;
+}
 
+.info-card a:hover {
+  color: #7c3aed;
+}
+
+.whatsapp-link {
+  color: #25d366 !important;
   font-weight: 600;
-
-  transition: 0.3s;
 }
 
 .whatsapp-link:hover {
-  background: #1ebe5d;
-
-  transform: translateY(-2px);
-
-  box-shadow: 0 12px 25px rgba(37, 211, 102, 0.3);
+  color: #128c7e !important;
 }
+
+/* ================================
+   RIGHT - ENQUIRY PANEL
+================================ */
+
+.enquiry-box {
+  background: #f7f5ff;
+  border-radius: 24px;
+  padding: 45px;
+  min-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border: 1px solid #eee9ff;
+}
+
+.enquiry-box .section-tag {
+  margin-bottom: 12px;
+}
+
+.enquiry-box h3 {
+  font-size: 32px;
+  line-height: 1.25;
+  margin: 0 0 15px;
+  color: #222;
+}
+
+.enquiry-box > p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #666;
+  margin: 0 0 30px;
+  max-width: 500px;
+}
+
+/* ================================
+   ENQUIRY CONTENT
+================================ */
+
+.enquiry-content {
+  background: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+}
+
+.enquiry-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #f0eaff;
+
+  font-size: 27px;
+}
+
+.enquiry-content h4 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #222;
+}
+
+.enquiry-content p {
+  margin: 0 auto 22px;
+  max-width: 430px;
+
+  font-size: 14px;
+  line-height: 1.6;
+  color: #777;
+}
+
+/* ================================
+   SEND ENQUIRY BUTTON
+================================ */
+
+.enquiry-btn {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+
+  padding: 16px 22px;
+
+  background: #7c3aed;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  transition: all 0.25s ease;
+}
+
+.enquiry-btn span {
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.enquiry-btn:hover {
+  background: #6928d9;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.25);
+}
+
+.enquiry-btn:hover span {
+  transform: translateX(5px);
+}
+
+.enquiry-content small {
+  display: block;
+  margin-top: 14px;
+
+  color: #999;
+  font-size: 12px;
+}
+
+/* ================================
+   QUICK WHATSAPP
+================================ */
+
+.quick-contact {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.quick-contact p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: #777;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 22px;
+
+  border-radius: 8px;
+
+  background: #25d366;
+  color: #fff !important;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5d;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 900px) {
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 60px 20px;
+  }
+
+  .contact-info {
+    padding-right: 0;
+  }
+
+  .contact-info h2 {
+    font-size: 34px;
+  }
+
+  .enquiry-box {
+    min-height: auto;
+    padding: 30px 20px;
+  }
+
+  .enquiry-box h3 {
+    font-size: 28px;
+  }
+
+  .enquiry-content {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .contact-section {
+    padding: 45px 16px;
+  }
+
+  .contact-info h2 {
+    font-size: 30px;
+  }
+
+  .enquiry-box {
+    border-radius: 18px;
+    padding: 25px 15px;
+  }
+
+  .enquiry-content {
+    padding: 25px 15px;
+  }
+}
+
 @media (max-width: 768px) {
   .contact-grid {
     grid-template-columns: 1fr;

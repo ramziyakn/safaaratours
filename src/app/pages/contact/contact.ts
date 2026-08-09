@@ -13,22 +13,10 @@ export class Contact {
   phone = '';
   message = '';
 
-  sendWhatsApp() {
-    const text = `Hello Safaara Tours,
-
-*New Travel Enquiry*
-
-Name: ${this.name}
-
-Email: ${this.email}
-
-Phone: ${this.phone}
-
-Travel Plans:
-${this.message}`;
-
-    const url = `https://wa.me/917902835185?text=${encodeURIComponent(text)}`;
-
-    window.open(url, '_blank');
+  sendEnquiry() {
+    window.open(
+      'https://docs.google.com/forms/d/e/1FAIpQLSchIknMg5TmzlxmQEtX46QYbJT_AZ6eUPKucUWL9Jg_2BxUIg/viewform?usp=dialog',
+      '_blank',
+    );
   }
 }
